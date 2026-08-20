@@ -53,8 +53,6 @@ npm install
 npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
 ## Customization
 
 - Add or edit banks in `src/data/banks.js`
